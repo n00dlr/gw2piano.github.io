@@ -10,9 +10,17 @@ This program attempts to recreate the playable intruments in Guild Wars 2 (GW2).
 ## Why???
 GW2 is an online game. I play on the NA servers all the way from OCE and am subject to depressing input lag, which makes playing instruments a nightmare on top of my already non-existent music skills.
 
-So I made a small program to simulate them but without the annoying latency issues.
+So I made a small program to simulate them, without the annoying latency issues.
+
+## Changelog
+### [1.1.1]
+- Added additional animations
+### [1.1.0]
+- Added unbreakable choir bell
+- Added info window
+- Fixed flute sounds abruptly stopping instead of tapering off
 
 <br>
 <br>
 
-Created using Scratch.
+Created using Scratch and converted into HTML using TurboWarp Packager.
