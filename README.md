@@ -14,7 +14,8 @@ So I made a small program to simulate them, without the annoying latency issues.
 
 ## Changelog
 ### [1.1.1]
-- Added additional animations
+- Added octave buff and skillbar swap animation
+- Replaced Minstrel low d sound
 ### [1.1.0]
 - Added unbreakable choir bell
 - Added info window
@@ -23,4 +24,4 @@ So I made a small program to simulate them, without the annoying latency issues.
 <br>
 <br>
 
-Created using Scratch and converted into HTML using TurboWarp Packager.
+Created using Scratch and converted into HTML using TurboWarp Packager. Sprites are from GW2 wiki and sounds are from the game.
