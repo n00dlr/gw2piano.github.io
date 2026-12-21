@@ -15,6 +15,7 @@ So I made a small program to simulate them, without the annoying latency issues.
 ## Changelog
 ### [1.1.1]
 - Added octave buff and skillbar swap animation
+- Changed input method; keys shoud be more responsive(?)
 - Replaced Minstrel low d sound
 ### [1.1.0]
 - Added unbreakable choir bell
